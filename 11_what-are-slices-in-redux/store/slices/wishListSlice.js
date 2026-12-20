@@ -13,7 +13,7 @@ export function removeWishListItem(productId) {
 // Reducer
 export default function wishListReducer(state = [], action) {
 
-  console.log('[wishListReducer] received action:', action.type)
+  // console.log('[wishListReducer] received action:', action.type)
 
 
   switch (action.type) {

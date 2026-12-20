@@ -47,10 +47,8 @@ function reducer(state = initialState, action) {
           })
           .filter((cartItem) => cartItem.quantity > 0),
       }
-
     case WISHLIST_ADD_ITEM:
       return { ...state, wishList: [...state.wishList, action.payload] }
-
     case WISHLIST_REMOVE_ITEM:
       return {
         ...state,

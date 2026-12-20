@@ -22,20 +22,6 @@ This project demonstrates a basic **Redux** setup with a counter logic implement
 
 This project demonstrates a basic **Redux** setup with a counter logic implemented in plain JavaScript (no React). It includes action types to manipulate the post count value and explains concepts like mutation, pure functions, reducers, and Redux state management step-by-step with practical examples.
 
----
-
-## 📂 Table of Contents
-
-1. [Mutation vs. Non-Mutation](#mutation-vs-non-mutation)
-2. [Pure Functions](#pure-functions)
-3. [Redux Basics](#redux-basics)
-4. [Reducer Design](#reducer-design)
-5. [Actions and Dispatch](#actions-and-dispatch)
-6. [Redux in Vanilla JS (Full Example)](#redux-in-vanilla-js)
-7. [Final Redux Flow Summary](#final-redux-flow-summary)
-
----
-
 ## 🔄 Mutation vs. Non-Mutation
 
 ### 📌 Context

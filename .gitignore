@@ -1,0 +1,4 @@
+# .gitignore at root
+**/node_modules/
+**/.parcel-cache/
+**/dist/

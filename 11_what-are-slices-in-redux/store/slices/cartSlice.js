@@ -148,8 +148,10 @@ const slice  = createSlice({
   }
 })
 
+// console.log("slice",slice);
+
 
 export const {addCartItem , removeCartItem , decreaseCartItemQuantity , increaseCartItemQuantity} =  slice.actions
 export default slice.reducer
 
-console.log("slice",slice);
+// console.log("slice",slice);

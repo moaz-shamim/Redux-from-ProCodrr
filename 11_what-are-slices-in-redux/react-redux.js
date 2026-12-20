@@ -18,5 +18,4 @@ export function Provider({ children, store }) {
 }
 
 export const useDispatch = () => useContext(StoreContext).dispatch
-export const useSelector = (selector) =>
-  selector(useContext(StoreContext).state)
+export const useSelector = (selector) => selector(useContext(StoreContext).state)
